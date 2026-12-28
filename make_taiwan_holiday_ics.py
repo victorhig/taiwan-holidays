@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""產生台灣國定假日 ICS 行事曆（自製版）。
+"""產生台灣國定假日 ICS 行事曆。
 
 資料依據：紀念日及節日實施條例（總統 114.5.28 公布）＋
-行政院人事行政總處「中華民國 116 年（西元 2027 年）政府行政機關辦公日曆表」。
-2027 年無調整放假、無補行上班日。
+行政院人事行政總處「政府行政機關辦公日曆表」（含 115 年 12 月與 116 年全年）。
+2026 年 12 月及 2027 年均無調整放假、無補行上班日。
 
 用法：
     python3 make_taiwan_holiday_ics.py                 # 輸出 2027-taiwan-holidays.ics
@@ -56,6 +56,15 @@ def D(y: int, m: int, d: int) -> dt.date:
 def build_2027() -> list[Holiday]:
     y = 2027
     return [
+        Holiday(
+            D(2026, 12, 25), D(2026, 12, 28),
+            "行憲紀念日連假（3天）",
+            [
+                "12/25（五）行憲紀念日",
+                "12/26（六）、12/27（日）例假日",
+            ],
+            "constitution-day-2026",
+        ),
         Holiday(
             D(y, 1, 1), D(y, 1, 4),
             "元旦連假（3天）",
@@ -227,7 +236,7 @@ def render(h: Holiday, now_stamp: str) -> str:
 def render_calendar(holidays: list[Holiday], cal_name: str, stamp: str) -> bytes:
     header = [
         "BEGIN:VCALENDAR",
-        "PRODID:-//victor//Taiwan Holidays 2027 (self-made)//ZH-TW//EN",
+        "PRODID:-//victor//Taiwan Holidays//ZH-TW//EN",
         "VERSION:2.0",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
@@ -235,8 +244,8 @@ def render_calendar(holidays: list[Holiday], cal_name: str, stamp: str) -> bytes
         f"X-WR-TIMEZONE:{TZ}",
         "X-WR-CALDESC:"
         + escape_text(
-            "2027 年台灣國定假日（自製版）。"
-            "依紀念日及節日實施條例與行政院人事行政總處 116 年辦公日曆表整理，"
+            "台灣國定假日（含 2026 年 12 月與 2027 年）。"
+            "依紀念日及節日實施條例與行政院人事行政總處辦公日曆表整理，"
             "無補行上班日。"
         ),
         "REFRESH-INTERVAL;VALUE=DURATION:P7D",
@@ -251,7 +260,7 @@ def render_calendar(holidays: list[Holiday], cal_name: str, stamp: str) -> bytes
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("-o", "--output", default="2027-taiwan-holidays.ics")
-    ap.add_argument("--name", default="2027 台灣國定假日（自製版）")
+    ap.add_argument("--name", default="台灣國定假日")
     args = ap.parse_args()
 
     holidays = build_2027()

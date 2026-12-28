@@ -1,15 +1,30 @@
 BEGIN:VCALENDAR
-PRODID:-//victor//Taiwan Holidays 2027 (self-made)//ZH-TW//EN
+PRODID:-//victor//Taiwan Holidays//ZH-TW//EN
 VERSION:2.0
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:2027 台灣國定假日（自製版）
+X-WR-CALNAME:台灣國定假日
 X-WR-TIMEZONE:Asia/Taipei
-X-WR-CALDESC:2027 年台灣國定假日（自製版）。依紀念日及節
- 日實施條例與行政院人事行政總處 116 年辦公日曆表整理
- ，無補行上班日。
+X-WR-CALDESC:台灣國定假日（含 2026 年 12 月與 2027 年）。依
+ 紀念日及節日實施條例與行政院人事行政總處辦公日曆
+ 表整理，無補行上班日。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:constitution-day-2026@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+SUMMARY:行憲紀念日連假（3天）
+DESCRIPTION:12/25（五）行憲紀念日\n12/26（六）、12/27（日）
+ 例假日\n－本行事曆自行整理，僅供個人規劃參考；政府
+ 機關依人事行政總處辦公日曆表，民間企業給假依勞動
+ 基準法由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
 BEGIN:VEVENT
 UID:new-year-2027@taiwan-holidays.local
 DTSTAMP:20261228T000000Z
