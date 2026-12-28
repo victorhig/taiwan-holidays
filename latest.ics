@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+PRODID:-//victor//Taiwan Holidays 2027 (self-made)//ZH-TW//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 台灣國定假日（自製版）
+X-WR-TIMEZONE:Asia/Taipei
+X-WR-CALDESC:2027 年台灣國定假日（自製版）。依紀念日及節
+ 日實施條例與行政院人事行政總處 116 年辦公日曆表整理
+ ，無補行上班日。
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:new-year-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:元旦連假（3天）
+DESCRIPTION:1/1（五）中華民國開國紀念日\n1/2（六）、1/3（
+ 日）例假日\n－本行事曆自行整理，僅供個人規劃參考；
+ 政府機關依人事行政總處辦公日曆表，民間企業給假依
+ 勞動基準法由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-new-year-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270211
+SUMMARY:農曆春節連假（7天）
+DESCRIPTION:2/4（四）除夕前一日（小年夜）\n2/5（五）除夕
+ （農曆十二月末日）\n2/6（六）農曆正月初一\n2/7（日）
+ 農曆正月初二\n2/8（一）農曆正月初三\n2/9（二）初一逢
+ 週六，補假\n2/10（三）初二逢週日，補假\n－本行事曆自
+ 行整理，僅供個人規劃參考；政府機關依人事行政總處
+ 辦公日曆表，民間企業給假依勞動基準法由勞資雙方協
+ 商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:peace-memorial-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270302
+SUMMARY:和平紀念日連假（3天）
+DESCRIPTION:2/28（日）和平紀念日\n2/28 逢週日，3/1（一）補
+ 假\n－本行事曆自行整理，僅供個人規劃參考；政府機關
+ 依人事行政總處辦公日曆表，民間企業給假依勞動基準
+ 法由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:childrens-and-tomb-sweeping-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270407
+SUMMARY:兒童節暨清明節連假（4天）
+DESCRIPTION:4/4（日）兒童節\n4/5（一）清明節\n4/6（二）兒
+ 童節逢週日，於清明節次日補假\n－本行事曆自行整理，
+ 僅供個人規劃參考；政府機關依人事行政總處辦公日曆
+ 表，民間企業給假依勞動基準法由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:labor-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:勞動節連假（3天）
+DESCRIPTION:5/1（六）勞動節\n5/1 逢週六，4/30（五）補假\n－
+ 本行事曆自行整理，僅供個人規劃參考；政府機關依人
+ 事行政總處辦公日曆表，民間企業給假依勞動基準法由
+ 勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-boat-festival-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:端午節
+DESCRIPTION:6/9（三）端午節（農曆五月初五），放假1日\n－
+ 本行事曆自行整理，僅供個人規劃參考；政府機關依人
+ 事行政總處辦公日曆表，民間企業給假依勞動基準法由
+ 勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:mid-autumn-festival-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:中秋節
+DESCRIPTION:9/15（三）中秋節（農曆八月十五），放假1日\n
+ －本行事曆自行整理，僅供個人規劃參考；政府機關依
+ 人事行政總處辦公日曆表，民間企業給假依勞動基準法
+ 由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:teachers-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:教師節（孔子誕辰紀念日）
+DESCRIPTION:9/28（二）教師節暨孔子誕辰紀念日，放假1日\n
+ －本行事曆自行整理，僅供個人規劃參考；政府機關依
+ 人事行政總處辦公日曆表，民間企業給假依勞動基準法
+ 由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271012
+SUMMARY:國慶日連假（3天）
+DESCRIPTION:10/10（日）國慶日\n10/10 逢週日，10/11（一）補假
+ \n－本行事曆自行整理，僅供個人規劃參考；政府機關依
+ 人事行政總處辦公日曆表，民間企業給假依勞動基準法
+ 由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:restoration-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271026
+SUMMARY:臺灣光復暨金門古寧頭大捷紀念日連假（3天）
+DESCRIPTION:10/25（一）臺灣光復暨金門古寧頭大捷紀念日\n10
+ /23（六）、10/24（日）例假日\n－本行事曆自行整理，僅
+ 供個人規劃參考；政府機關依人事行政總處辦公日曆表
+ ，民間企業給假依勞動基準法由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:constitution-day-2027@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271227
+SUMMARY:行憲紀念日連假（3天）
+DESCRIPTION:12/25（六）行憲紀念日\n12/25 逢週六，12/24（五）
+ 補假\n－本行事曆自行整理，僅供個人規劃參考；政府機
+ 關依人事行政總處辦公日曆表，民間企業給假依勞動基
+ 準法由勞資雙方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-2028@taiwan-holidays.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280103
+SUMMARY:2028 元旦連假（3天）
+DESCRIPTION:2028/1/1（六）中華民國開國紀念日\n2028/1/1 逢週
+ 六，2027/12/31（五）補假\n2028/1/2（日）例假日\n－本行事
+ 曆自行整理，僅供個人規劃參考；政府機關依人事行政
+ 總處辦公日曆表，民間企業給假依勞動基準法由勞資雙
+ 方協商。
+CATEGORIES:國定假日,連假
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
